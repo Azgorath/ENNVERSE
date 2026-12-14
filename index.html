@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#090711">
+    <meta name="description" content="ENNVERSE is an offline-ready personal library for spiritual chants and audio.">
+    <link rel="icon" href="./icons/icon.svg" type="image/svg+xml">
+    <link rel="manifest" href="./manifest.json">
+    <link rel="stylesheet" href="./style.css">
+    <title>ENNVERSE — Your personal chant library</title>
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <a class="brand" href="#home" aria-label="ENNVERSE home"><span class="brand-mark">E</span><span>ENN<span class="brand-light">VERSE</span></span></a>
+        <p class="nav-caption">WORKSPACE</p>
+        <nav class="main-nav" aria-label="Main navigation">
+          <a href="#home" data-nav="home"><span class="nav-icon">⌂</span>Home</a>
+          <a href="#library" data-nav="library"><span class="nav-icon">◈</span>All chants <span class="nav-count" id="catalog-count"></span></a>
+          <a href="#categories" data-nav="categories"><span class="nav-icon">⬡</span>Categories</a>
+          <a href="#my-library" data-nav="my-library"><span class="nav-icon">▤</span>My library</a>
+          <a href="#favorites" data-nav="favorites"><span class="nav-icon">♡</span>Favorites</a>
+          <a href="#playlists" data-nav="playlists"><span class="nav-icon">☷</span>Playlists</a>
+        </nav>
+        <div class="sidebar-spacer"></div>
+        <a class="add-link" href="#add"><span>＋</span> Add a chant</a>
+        <a class="settings-link" href="#settings"><span class="nav-icon">⚙</span>Settings</a>
+        <div class="sidebar-note"><span class="status-dot"></span> Your library stays on this device</div>
+      </aside>
+      <main class="main-content">
+        <header class="topbar">
+          <button class="mobile-brand" data-go="home" aria-label="ENNVERSE home"><span class="brand-mark">E</span> ENNVERSE</button>
+          <div class="breadcrumb" id="breadcrumb">YOUR SPACE <span>/</span> HOME</div>
+          <div class="top-actions">
+            <button class="icon-button install-button hidden" id="install-button" title="Install ENNVERSE" aria-label="Install ENNVERSE">↓</button>
+            <a class="avatar" href="#settings" aria-label="Settings">E</a>
+          </div>
+        </header>
+        <section id="app" class="view" aria-live="polite"></section>
+      </main>
+      <nav class="mobile-nav" aria-label="Mobile navigation">
+        <a href="#home" data-nav="home"><span>⌂</span>Home</a>
+        <a href="#library" data-nav="library"><span>◈</span>Library</a>
+        <a href="#favorites" data-nav="favorites"><span>♡</span>Saved</a>
+        <a href="#playlists" data-nav="playlists"><span>☷</span>Playlists</a>
+        <a href="#settings" data-nav="settings"><span>⚙</span>Settings</a>
+      </nav>
+    </div>
+    <footer class="player-dock" id="player-dock" aria-label="Audio player">
+      <div class="dock-track"><div class="cover-mini">✧</div><div class="dock-title"><strong id="dock-title">Choose a chant</strong><span id="dock-subtitle">Your personal sound space</span></div></div>
+      <div class="dock-controls"><div class="dock-buttons"><button data-player="previous" aria-label="Previous chant">|◀</button><button class="play-button" data-player="toggle" aria-label="Play or pause">▶</button><button data-player="next" aria-label="Next chant">▶|</button></div><div class="dock-progress"><span id="elapsed">0:00</span><input id="progress" type="range" min="0" max="1000" value="0" aria-label="Playback position"><span id="duration">0:00</span></div></div>
+      <div class="dock-options"><button data-player="shuffle" aria-label="Toggle shuffle" title="Shuffle">⤨</button><button data-player="repeat" aria-label="Toggle repeat" title="Repeat">↻</button><label class="volume-control" aria-label="Volume">◖<input id="volume" type="range" min="0" max="1" step="0.01" value="0.8"></label><button data-go="player" aria-label="Open full player">⌃</button></div>
+      <audio id="audio" preload="metadata"></audio>
+      <div id="youtube-player" class="youtube-player hidden"></div>
+    </footer>
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>

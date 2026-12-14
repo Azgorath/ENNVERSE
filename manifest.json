@@ -1,0 +1,19 @@
+{
+  "name": "ENNVERSE — Personal Chant Library",
+  "short_name": "ENNVERSE",
+  "description": "An offline-ready personal library for spiritual chants and audio.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#090711",
+  "theme_color": "#090711",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "./icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
